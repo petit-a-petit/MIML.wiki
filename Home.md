@@ -5,4 +5,6 @@
 
 ## ERD
 
+
 ## API GUIDE
+[API 문서 확인하기](https://github.com/petit-a-petit/MIML/wiki/API-GUIDE)
