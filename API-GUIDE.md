@@ -39,3 +39,88 @@ Content-type : application/json
     "timestamp": "2023-08-04T11:19:32.595023"
 }
 ````
+
+# 아티스트
+## 사용자가 좋아요 한 아티스트 조회
+```text
+get /artist/liked
+Host : localhost:8080
+Authorization : Bearer ${ACCESS_TOKEN}
+Content-type : application/json
+```
+
+### Request Body
+
+```json
+{
+    
+}
+```
+
+### Response
+
+```json
+200 OK
+{
+    [
+        {
+            "artistId": 1,
+            "artistName": "BTS"
+        },
+        {
+            "artistId": 6,
+            "artistName": "IVE"
+        }
+    ]   
+}
+````
+
+## 아티스트 좋아요
+```text
+POST /artist/like/{artistId}
+Host : localhost:8080
+Authorization : Bearer ${ACCESS_TOKEN}
+Content-type : application/json
+```
+
+### Request Body
+
+```json
+{
+
+}
+```
+
+### Response
+
+```json
+200 OK
+{
+
+}
+````
+
+## 아티스트 좋아요 취소
+```text
+DELETE /artist/like/{artistId}
+Host : localhost:8080
+Authorization : Bearer ${ACCESS_TOKEN}
+Content-type : application/json
+```
+
+### Request Body
+
+```json
+{
+
+}
+```
+
+### Response
+
+```json
+200 OK
+{
+
+}
+````
