@@ -131,7 +131,7 @@ Content-type : application/json
 }
 ````
 
-# 아티스트
+# ✅ 아티스트
 ## 사용자가 좋아요 한 아티스트 조회
 ```text
 get /artist/liked
