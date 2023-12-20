@@ -130,6 +130,34 @@ Content-type : application/json
     ]   
 }
 ````
+# ✅ 노래
+## 저장된 노래 정보 조회
+```text
+get /track?page=0&size=10
+Host : localhost:8080
+Content-type : application/json
+```
+
+### Response
+```json
+[
+    {
+        "id": 1,
+        "rank": 1,
+        "uri": "spotify:track:6b2oQwSGFkzsMtQruIWm2p",
+        "name": "Track Name 1",
+        "source": "SM"
+    },
+    {
+        "id": 2,
+        "rank": 2,
+        "uri": "spotify:track:4y4spB9m0Q6026KfkAvy9C",
+        "name": "Track Name 2",
+        "source": "JYP"
+    }
+]
+```
+
 
 # ✅ 아티스트
 ## 사용자가 좋아요 한 아티스트 조회
