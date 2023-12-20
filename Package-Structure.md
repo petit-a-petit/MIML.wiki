@@ -9,7 +9,7 @@ miml
     ㄴ domain
     |   ㄴ artist                                    #
     |   ㄴ auth                                      # 인증 관련 디렉토리
-    |   ㄴ friendship                                # 친구 기능 관련 디렉토리
+    |   ㄴ friendship                                # 친구 관련 디렉토리
     |   ㄴ mail                                      #
     |   ㄴ member                                    #
     |   ㄴ notification                              #
