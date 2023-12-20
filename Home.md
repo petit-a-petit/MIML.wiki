@@ -1,7 +1,7 @@
 ✨ Welcome to the MIML wiki!
 
-## Project Structure
-[프로젝트 구조 확인하기](https://github.com/petit-a-petit/MIML/wiki/Project-Structure)
+## Package Structure
+[패키지 구조 확인하기](https://github.com/petit-a-petit/MIML/wiki/Package-Structure)
 
 ## ERD
 [ERD 확인하기](https://github.com/petit-a-petit/MIML/wiki/ERD)
