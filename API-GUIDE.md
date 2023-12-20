@@ -140,14 +140,6 @@ Authorization : Bearer ${ACCESS_TOKEN}
 Content-type : application/json
 ```
 
-### Request Body
-
-```json
-{
-    
-}
-```
-
 ### Response
 
 ```json
@@ -174,21 +166,10 @@ Authorization : Bearer ${ACCESS_TOKEN}
 Content-type : application/json
 ```
 
-### Request Body
-
-```json
-{
-
-}
-```
-
 ### Response
 
 ```json
 200 OK
-{
-
-}
 ````
 
 ## 아티스트 좋아요 취소
@@ -199,19 +180,8 @@ Authorization : Bearer ${ACCESS_TOKEN}
 Content-type : application/json
 ```
 
-### Request Body
-
-```json
-{
-
-}
-```
-
 ### Response
 
 ```json
 200 OK
-{
-
-}
 ````
